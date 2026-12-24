@@ -5,7 +5,7 @@
       {
         "type": "image",
         "cls": "o o-h-h-0-0",
-        "src": "/assets/a8d40c-logo.png",
+        "src": "/assets/8be9bf-logo.png",
         "alt": "Working Websites",
         "href": "/"
       },
@@ -166,7 +166,7 @@
       "seo": {
         "title": "Contact | Working Websites Toowoomba",
         "description": "Book a free one-hour consultation with Working Websites in Toowoomba. Call 07 4613 1600.",
-        "canonical": "http://127.0.0.1:43253/contact"
+        "canonical": "http://127.0.0.1:39899/contact"
       },
       "sections": [
         {
@@ -424,7 +424,7 @@
       "seo": {
         "title": "Working Websites | Web design in Toowoomba",
         "description": "Web design, hosting and digital marketing for small and medium businesses in Toowoomba. Book a free consultation.",
-        "canonical": "http://127.0.0.1:43253/"
+        "canonical": "http://127.0.0.1:39899/"
       },
       "sections": [
         {
@@ -441,7 +441,7 @@
             {
               "type": "image",
               "cls": "o o-home-c-1-0-0-0",
-              "src": "/assets/7e4f56-w-night.svg",
+              "src": "/assets/032f48-w-night.svg",
               "alt": ""
             },
             {
@@ -522,13 +522,13 @@
             {
               "type": "image",
               "cls": "o o-home-c-1-1-1-0-2",
-              "src": "/assets/986f7f-ui-page.svg",
+              "src": "/assets/a196f3-ui-page.svg",
               "alt": ""
             },
             {
               "type": "image",
               "cls": "o o-home-c-1-1-1-2-2",
-              "src": "/assets/e178b6-ui-tap.svg",
+              "src": "/assets/ae01ec-ui-tap.svg",
               "alt": ""
             },
             {
