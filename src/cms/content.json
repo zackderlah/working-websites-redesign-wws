@@ -1,0 +1,950 @@
+{
+  "site": {
+    "name": "Web design in Toowoomba",
+    "header": [
+      {
+        "type": "image",
+        "cls": "o o-h-h-0-0",
+        "src": "/assets/a8d40c-logo.png",
+        "alt": "Working Websites",
+        "href": "/"
+      },
+      {
+        "type": "text",
+        "cls": "o o-h-h-1",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Working Websites",
+                "target": "_self",
+                "style": "color:rgb(255, 255, 255)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "cls": "o o-h-h-3",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "07 4613 1600",
+                "href": "tel:0746131600",
+                "target": "_self",
+                "style": "text-decoration:none;color:rgb(255, 255, 255)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "menu",
+        "cls": "o o-h-h-menu",
+        "items": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ],
+        "icon": "/assets/menu-bars.svg"
+      }
+    ],
+    "footer": [
+      {
+        "type": "box",
+        "cls": "o o-f-f--top"
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-f-0",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Working Websites",
+                "target": "_self",
+                "style": "color:rgb(26, 30, 41)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-f-1",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "25 Alford Street",
+                "target": "_self",
+                "style": "color:rgb(26, 30, 41)"
+              },
+              {
+                "br": true
+              },
+              {
+                "text": "Mount Lofty Qld 4350",
+                "target": "_self",
+                "style": "color:rgb(26, 30, 41)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-f-2",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "07 4613 1600",
+                "href": "tel:0746131600",
+                "target": "_self",
+                "style": "text-decoration:underline;color:rgb(26, 30, 41)"
+              },
+              {
+                "br": true
+              },
+              {
+                "text": "0405 329 852",
+                "href": "tel:0405329852",
+                "target": "_self",
+                "style": "text-decoration:underline;color:rgb(26, 30, 41)"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "cls": "o o-f-f-3",
+        "blocks": [
+          {
+            "tag": "p",
+            "runs": [
+              {
+                "text": "Monday to Friday",
+                "target": "_self",
+                "style": "color:rgb(26, 30, 41)"
+              },
+              {
+                "br": true
+              },
+              {
+                "text": "9am to 5pm",
+                "target": "_self",
+                "style": "color:rgb(26, 30, 41)"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fonts": [
+      "https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400;0,500;0,600;0,700&display=swap"
+    ]
+  },
+  "pageContent": {
+    "/contact": {
+      "key": "contact",
+      "bodyClass": "page-contact",
+      "footerClass": "site-footer f-contact",
+      "seo": {
+        "title": "Contact | Working Websites Toowoomba",
+        "description": "Book a free one-hour consultation with Working Websites in Toowoomba. Call 07 4613 1600.",
+        "canonical": "http://127.0.0.1:43253/contact"
+      },
+      "sections": [
+        {
+          "cls": "band b-contact-0",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-contact-c-1-0-1-bg"
+            },
+            {
+              "type": "form",
+              "cls": "o o-contact-c-1-0-1-0",
+              "fields": [
+                {
+                  "lcls": "fl-0",
+                  "fcls": "ff-0",
+                  "tag": "input",
+                  "type": "text",
+                  "label": "Name",
+                  "name": "name",
+                  "required": true
+                },
+                {
+                  "lcls": "fl-1",
+                  "fcls": "ff-1",
+                  "tag": "input",
+                  "type": "tel",
+                  "label": "Phone",
+                  "name": "phone",
+                  "required": true
+                },
+                {
+                  "lcls": "fl-2",
+                  "fcls": "ff-2",
+                  "tag": "input",
+                  "type": "email",
+                  "label": "Email",
+                  "name": "email",
+                  "required": true
+                },
+                {
+                  "lcls": "fl-3",
+                  "fcls": "ff-3",
+                  "tag": "textarea",
+                  "type": "textarea",
+                  "label": "What do your customers search for?",
+                  "name": "what-do-your-customers-search-for",
+                  "required": false
+                }
+              ],
+              "submit": "Book a free consultation"
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-0-0-0",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Let us get you ready.",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-0-0-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Book a free consultation: one hour to look at what you have, what you need and what it would cost.",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-0-0-2",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "07 4613 1600",
+                      "href": "tel:0746131600",
+                      "target": "_self",
+                      "style": "font-weight:700;text-decoration:underline;color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-0-0-3",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Monday to Friday, 9am to 5pm",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-contact-1",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-contact-c-1-1-1-0-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-contact-c-1-1-1-1-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-contact-c-1-1-1-2-bg"
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-1-0",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "What happens next",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-1-1-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "We call you back",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-1-1-0-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "To find an hour that suits you.",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-1-1-1-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "We talk",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-1-1-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "About the business first, the website second.",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-1-1-2-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "You decide",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-contact-c-1-1-1-2-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "With a clear idea of what to do and what it costs.",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "/": {
+      "key": "home",
+      "bodyClass": "page-home",
+      "footerClass": "site-footer f-home",
+      "seo": {
+        "title": "Working Websites | Web design in Toowoomba",
+        "description": "Web design, hosting and digital marketing for small and medium businesses in Toowoomba. Book a free consultation.",
+        "canonical": "http://127.0.0.1:43253/"
+      },
+      "sections": [
+        {
+          "cls": "band b-home-0",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-home-c-1-0-0-2-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-1-0-0-2-1-bg"
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-c-1-0-0-0",
+              "src": "/assets/7e4f56-w-night.svg",
+              "alt": ""
+            },
+            {
+              "type": "button",
+              "cls": "o o-home-c-1-0-1-1 btn",
+              "label": "Book a free consultation",
+              "href": "/contact"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-0-0-1",
+              "blocks": [
+                {
+                  "tag": "h1",
+                  "runs": [
+                    {
+                      "text": "Your next customer is about to look you up.",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-0-0-2-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "a good plumber near me",
+                      "target": "_self",
+                      "style": "color:rgb(77, 86, 102)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-0-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "We make sure they find you, like what they see and get in touch.",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-1",
+          "objects": [
+            {
+              "type": "box",
+              "cls": "o o-home-c-1-1-1-0-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-1-1-1-1-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-1-1-1-2-bg"
+            },
+            {
+              "type": "box",
+              "cls": "o o-home-c-1-1-1-3-bg"
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-c-1-1-1-0-2",
+              "src": "/assets/986f7f-ui-page.svg",
+              "alt": ""
+            },
+            {
+              "type": "image",
+              "cls": "o o-home-c-1-1-1-2-2",
+              "src": "/assets/e178b6-ui-tap.svg",
+              "alt": ""
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-1-0",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "They will want three answers. We build your website to give them.",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-1-1-0-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Is this what I need?",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-1-1-0-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Clear words in a sensible order, designed for the phone first.",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-1-1-1-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "Can I trust them?",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-1-1-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "A design made for your business, never a template with your logo on it. You look as good online as you are in person.",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-1-1-2-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "What do I do next?",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-1-1-2-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Call, book or buy. One clear step on every page.",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-1-1-3-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "And they have to find you first.",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-1-1-3-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Google search, Google Ads and social media, with reports in plain English.",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-2",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-2-0",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "From first call to working website",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-2-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "1",
+                      "target": "_self",
+                      "style": "color:rgb(16, 100, 201)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-2-1-1-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "We talk for an hour",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-2-1-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Free. You tell us about the business, we tell you what we would do.",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-2-2-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "2",
+                      "target": "_self",
+                      "style": "color:rgb(16, 100, 201)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-2-2-1-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "We design and build",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-2-2-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "You get a quote first and see the design before we build it.",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-2-3-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "3",
+                      "target": "_self",
+                      "style": "color:rgb(16, 100, 201)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-2-3-1-0",
+              "blocks": [
+                {
+                  "tag": "h3",
+                  "runs": [
+                    {
+                      "text": "We look after it",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-2-3-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Hosting, changes and marketing, with one phone number for all of it.",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-3",
+          "objects": [
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-3-0",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "You deal with people here in Toowoomba.",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-3-1-0",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "49 clients are in our portfolio, from Meals on Wheels Toowoomba to Power FM Radio.",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-3-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "Hosting starts at $45 a month.",
+                      "target": "_self",
+                      "style": "color:rgb(255, 255, 255)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "cls": "band b-home-4",
+          "objects": [
+            {
+              "type": "button",
+              "cls": "o o-home-c-1-4-1-0 btn",
+              "label": "Book a free consultation",
+              "href": "/contact"
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-4-0",
+              "blocks": [
+                {
+                  "tag": "h2",
+                  "runs": [
+                    {
+                      "text": "Be ready when they search.",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "cls": "o o-home-c-1-4-1-1",
+              "blocks": [
+                {
+                  "tag": "p",
+                  "runs": [
+                    {
+                      "text": "or call ",
+                      "target": "_self",
+                      "style": "color:rgb(26, 30, 41)"
+                    },
+                    {
+                      "text": "07 4613 1600",
+                      "href": "tel:0746131600",
+                      "target": "_self",
+                      "style": "text-decoration:underline;color:rgb(26, 30, 41)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
